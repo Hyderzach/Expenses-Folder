@@ -1,0 +1,12 @@
+vendor_detection:
+  # regex checked against first page text; first match wins
+  vendor_regex:
+    - name: "Acme Corp"
+      pattern: "(?im)^\\s*Acme\\s+Corp(?:oration)?\\b"
+    - name: "Globex"
+      pattern: "(?im)^\\s*Globex\\s+(?:Inc|LLC)\\b"
+
+invoice_detection:
+  # Optional additional invoice number patterns
+  invoice_regex:
+    - "(?im)Billing\\s*#\\s*[:\\-]?\\s*([A-Z0-9\\-]+)"
